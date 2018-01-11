@@ -4,7 +4,9 @@ The goal of AOMcontrol is to provide a simple MATLAB interface that allows the u
 
 ### Organization
 
-#### File organization:
+#### File organization
+
+The file structure of AOMcontrol is as follows: 
 
 ```
 AOMcontrol
@@ -16,7 +18,9 @@ AOMcontrol
     +aom
 ```
 
-#### Parameter organization within an AOMcontrol experiment.
+The main program files are contained in the highest level directory ``AOMcontrol``. The directory ``BMP_files`` contains a database of commonly used BMP files. In general, no new files should be added to this directory. When a new BMP or BUF file is to be created during an experiment, it should be saved in the ``tempStimulus`` directory and deleted at the conclusion of the experiment. Scripts for running experiments are saved in the ``Experiments`` directory. Finally, the directories beginning with ``+`` contain functions commonly used during experiments. These methods were added to simplify experiment scripts and reduce the amount of redundant code.
+
+#### Parameter organization within an AOMcontrol experiment
 
 The parameters for controlling stimuli are organized into three structures with self explanatory names (**StimParams**, **SYSPARAMS**, **VideoParams**). However, properly setting the fields in each structure to produce the desired behavior is not always entirely straight forward.
 
@@ -24,7 +28,7 @@ The parameters for controlling stimuli are organized into three structures with 
 `SYSPARAMS`
 `VideoParams`
 
-### Mov structure.
+### Mov structure
 
 The closest AOMcontrol comes to mimicking a program that controls a CRT monitor is with the **Mov** structure, which controls the sequence of image files to be displayed in each of the stimulus channels.
 
@@ -36,17 +40,15 @@ An example experiment called Perimetry.m is included in this distribution. This 
 
 ##### Initializing an experiment.
 
-##### Generating stimuli and updating Mov structure.
+##### Generating stimuli and updating Mov structure
 
 ##### Parse_Load_Buffer()
 
-##### Updating AOMcontrol gui.
+##### Updating AOMcontrol gui
 
 ##### PlayMovie()
 
-#### Linearity of AOM output
-
-##### buf vs bmp vs Mov.aomXpow
+#### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
 
 ### Issue tracking
 
