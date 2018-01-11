@@ -52,6 +52,8 @@ An example experiment called Perimetry.m is included in this distribution. This 
 
 ### Online versus Offline mode
 
+### Versions, releases
+
 ### Platform independence
 
 AOMcontrol was written for a Windows based system with custom hardware. The code has been modified so that it will now run in offline mode (not connected to an AOSLO) on any system (Windows, Mac or Linux).
