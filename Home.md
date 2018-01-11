@@ -23,6 +23,6 @@ Linearity of AOM output
 
 ### Issue tracking
 
-Issues, bugs and feature requests should be logged in the (Issues tab)[https://github.com/RoordaLab/AOMcontrol/issues].
+Issues, bugs and feature requests should be logged in the [Issues tab](https://github.com/RoordaLab/AOMcontrol/issues).
 
 ### Contributing
