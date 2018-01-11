@@ -1,17 +1,28 @@
 AOMcontrol is a program for running vision experiments in a custom built AOSLO.
 
-## Organization
+### Organization
 
-## Designing experiments
+AOMcontrol
+|____ BMP_files
+|____ Experiments
+|____ tempStimulus
 
-### Parse_Load_Buffer
+### Designing experiments
 
-### PlayMovie
+An example experiment called Perimetry.m is included in this distribution.
 
-### buf vs bmp vs Mov.aomXpow
+#### Critical steps:
 
-### Linearity of AOM output
+##### Parse_Load_Buffer()
 
-## Issue tracking
+##### PlayMovie()
 
-## Contributing
+##### buf vs bmp vs Mov.aomXpow
+
+Linearity of AOM output
+
+### Issue tracking
+
+Issues, bugs and feature requests should be logged in the (Issues tab)[https://github.com/RoordaLab/AOMcontrol/issues].
+
+### Contributing
