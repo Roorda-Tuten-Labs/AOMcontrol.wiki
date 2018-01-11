@@ -2,13 +2,15 @@ AOMcontrol is a program for running vision experiments in a custom built AOSLO.
 
 ### Organization
 
+```
 AOMcontrol
-
-|____ BMP_files
-
-|____ Experiments
-
-|____ tempStimulus
+    BMP_files
+    Experiments
+    tempStimulus
+    +exp
+    +stim
+    +aom
+```
 
 ### Designing experiments
 
@@ -29,3 +31,4 @@ Linearity of AOM output
 Issues, bugs and feature requests should be logged in the [Issues tab](https://github.com/RoordaLab/AOMcontrol/issues).
 
 ### Contributing
+
