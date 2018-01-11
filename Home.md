@@ -56,3 +56,4 @@ Issues, bugs and feature requests should be logged in the [Issues tab](https://g
 
 ### Contributing
 
+Those wishing to make changes to the code should download the repository with git and submit a [pull request](https://help.github.com/articles/about-pull-requests/).
