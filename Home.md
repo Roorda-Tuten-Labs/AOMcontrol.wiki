@@ -50,6 +50,12 @@ An example experiment called Perimetry.m is included in this distribution. This 
 
 #### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
 
+### Online versus Offline mode
+
+### Platform independence
+
+AOMcontrol was written for a Windows based system with custom hardware. The code has been modified so that it will now run in offline mode (not connected to an AOSLO) on any system (Windows, Mac or Linux).
+
 ### Issue tracking
 
 Issues, bugs and feature requests should be logged in the [Issues tab](https://github.com/RoordaLab/AOMcontrol/issues).
