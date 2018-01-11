@@ -18,7 +18,7 @@ AOMcontrol
 
 Data organization within an AOMcontrol experiment:
 
-StimParams
+`StimParams'
 SYSPARAMS
 VideoParams
 OrigFrame
