@@ -4,7 +4,7 @@ The goal of AOMcontrol is to provide a simple MATLAB interface that allows the u
 
 ### Organization
 
-File organization
+#### File organization:
 
 ```
 AOMcontrol
@@ -16,13 +16,13 @@ AOMcontrol
     +aom
 ```
 
-Data organization within an AOMcontrol experiment:
+#### Parameter organization within an AOMcontrol experiment.
 
-`StimParams'
-SYSPARAMS
-VideoParams
-OrigFrame
-CurrFrame
+The parameters for controlling stimuli are organized into three structures with self explanatory names (**StimParams**, **SYSPARAMS**, **VideoParams**). However, properly setting the fields in each structure to produce the desired behavior is not always entirely straight forward.
+
+`StimParams` 
+`SYSPARAMS`
+`VideoParams`
 
 ### Designing experiments
 
@@ -31,6 +31,8 @@ An example experiment called Perimetry.m is included in this distribution. This 
 #### Critical steps:
 
 ##### Parse_Load_Buffer()
+
+##### Updating AOMcontrol gui.
 
 ##### PlayMovie()
 
