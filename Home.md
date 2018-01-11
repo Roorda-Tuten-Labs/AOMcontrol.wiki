@@ -3,8 +3,11 @@ AOMcontrol is a program for running vision experiments in a custom built AOSLO.
 ### Organization
 
 AOMcontrol
+
 |____ BMP_files
+
 |____ Experiments
+
 |____ tempStimulus
 
 ### Designing experiments
