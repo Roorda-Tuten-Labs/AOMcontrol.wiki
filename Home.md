@@ -1,6 +1,10 @@
-AOMcontrol is a program for running vision experiments in a custom built AOSLO.
+AOMcontrol is a program for running vision experiments in a custom built AOSLO. 
+
+The goal of AOMcontrol is to provide a simple MATLAB interface that allows the user to design experiments in a manner similar to a CRT monitor.
 
 ### Organization
+
+File organization
 
 ```
 AOMcontrol
@@ -12,9 +16,17 @@ AOMcontrol
     +aom
 ```
 
+Data organization within an AOMcontrol experiment:
+
+StimParams
+SYSPARAMS
+VideoParams
+OrigFrame
+CurrFrame
+
 ### Designing experiments
 
-An example experiment called Perimetry.m is included in this distribution.
+An example experiment called Perimetry.m is included in this distribution. This is a very basic example that will present stimuli at four offset locations and measure thresholds there with an adaptive staircase procedure. Two staircases are run for each location. This example has been extensively documented and is a good place to start getting familiar with how the experiments are designed.
 
 #### Critical steps:
 
@@ -22,9 +34,9 @@ An example experiment called Perimetry.m is included in this distribution.
 
 ##### PlayMovie()
 
-##### buf vs bmp vs Mov.aomXpow
+#### Linearity of AOM output
 
-Linearity of AOM output
+##### buf vs bmp vs Mov.aomXpow
 
 ### Issue tracking
 
