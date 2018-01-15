@@ -10,16 +10,16 @@ The goal of AOMcontrol is to provide a simple MATLAB interface that allows the u
 
 All of the technology developed by the Roorda lab has been described in peer reviewed publications. Key publications include:
 
-* [AOSLO](https://www.osapublishing.org/oe/abstract.cfm?URI=OPEX-10-9-405)
+* [AOSLO design](https://www.osapublishing.org/oe/abstract.cfm?URI=OPEX-10-9-405)
 * [Stimulus delivery](http://roorda.vision.berkeley.edu/Pubs/Poonja_2005.pdf)
 * [High-res eye tracking](https://www.osapublishing.org/oe/abstract.cfm?uri=oe-15-21-13731)
-* [Hardware](https://www.osapublishing.org/oe/abstract.cfm?uri=oe-18-17-17841)
-* [Correcting Chromatic Abberation](https://www.osapublishing.org/boe/abstract.cfm?uri=boe-3-9-2066)
+* [Hardware design](https://www.osapublishing.org/oe/abstract.cfm?uri=oe-18-17-17841)
+* [Correcting chromatic aberration](https://www.osapublishing.org/boe/abstract.cfm?uri=boe-3-9-2066)
 * [Single cone psychophysics](http://roorda.vision.berkeley.edu/Pubs/Harmening_JNeuro_2014.pdf)
 
 #### Versions, releases
 
-Versioning will be organized by [releases](https://github.com/RoordaLab/AOMcontrol/releases), which can be downloaded without needing to install or understand git. This functionality has not been setup yet, but will be shortly.
+Major changes will be offered through [releases](https://github.com/RoordaLab/AOMcontrol/releases), which can be downloaded without needing to install or understand git. This functionality has not been setup yet, but will be shortly.
 
 #### Platform independence
 
