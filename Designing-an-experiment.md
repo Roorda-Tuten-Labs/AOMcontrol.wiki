@@ -14,5 +14,3 @@ An example experiment called Perimetry.m is included in this distribution. This 
 ##### PlayMovie()
 
 #### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
-
-### Online versus Offline mode
