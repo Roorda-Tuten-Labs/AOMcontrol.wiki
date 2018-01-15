@@ -1,4 +1,4 @@
-The core functionality of AOMcontrol is built around a four parameter structures that ultimately control the AOMs. The parameters are sent either to ICANDI or the FPGA board via ICANDI. AOMcontrol exposes those parameters to the user and by updating them during an experiment, the behavior of the system can be adapted to the needs of the experiment. Therefore, understanding the role of each parameter structure and when it should be updated is critical to successfully implementing a psychophysical routine.
+AOMcontrol is built around four parameter structures that ultimately control the physical AOMs. During an experiment, the parameters are sent on the fly to either ICANDI or the FPGA board via ICANDI in order to update the behavior of the system. *Therefore, understanding the role of each parameter structure and when it should be updated is critical to successfully implementing a psychophysical routine.*
 
 #### Parameter organization within an AOMcontrol experiment
 
