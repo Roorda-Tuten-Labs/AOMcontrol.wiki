@@ -9,7 +9,7 @@ The parameters for controlling stimuli are organized into four structures with s
 StimParams tells ICANDI which files to load into buffer. The parameters of the [Mov](#Mov-structure) structure below will specify more details about how those image files should be displayed, e.g. the frame order, which AOM, xy position, etc.
 
 After changes are made to StimParams, [Parse_Load_Buffer()](https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#parse_load_buffer)
- ([source code])(https://github.com/RoordaLab/AOMcontrol/blob/master/Parse_Load_Buffers.m) must be called (with the parseon flag set to 0).
+ ([source code](https://github.com/RoordaLab/AOMcontrol/blob/master/Parse_Load_Buffers.m)) must be called (with the parseon flag set to 0).
 
 ###### StimParam fields:
 
