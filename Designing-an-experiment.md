@@ -5,7 +5,13 @@ An example experiment called Perimetry.m is included in this distribution. This 
 
 ##### Initializing an experiment.
 
-##### Generating stimuli and updating Mov structure
+##### Selecting cone locations.
+
+##### Correcting for TCA.
+
+##### Generating stimuli 
+
+##### Updating Mov structure
 
 ##### Parse_Load_Buffer()
 
@@ -14,3 +20,5 @@ An example experiment called Perimetry.m is included in this distribution. This 
 ##### PlayMovie()
 
 #### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
+
+#### AOM1 or AOM2 offsets vs AOM0 location (loc).
