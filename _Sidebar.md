@@ -1,5 +1,7 @@
 * [Home](https://github.com/RoordaLab/AOMcontrol/wiki)
 
+* [Basics](https://github.com/RoordaLab/AOMcontrol/wiki/AOMcontrol-organization#basics)
+
 * [Organization](https://github.com/RoordaLab/AOMcontrol/wiki/AOMcontrol-organization)
 
 * [Parameter structures](https://github.com/RoordaLab/AOMcontrol/wiki/Parameter-structures)
