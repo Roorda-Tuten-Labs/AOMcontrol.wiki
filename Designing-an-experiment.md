@@ -15,16 +15,24 @@ CFG = perimetry_CFG_gui();
 
 The fields in CFG will then be used throughout the experiment to tailor the stimuli as directed by the user.
 
+##### Selecting cone locations.
+
+##### Correcting for TCA.
+
+[aom.apply_TCA_offsets_to_locs()](https://github.com/RoordaLab/AOMcontrol/blob/master/%2Baom/apply_TCA_offsets_to_locs.m)
+
+```
+[aom2offx_mat, aom2offy_mat] = aom.apply_TCA_offsets_to_locs(...
+    tca_green(1, :), cross_xy, stim_offsets_xy, ...
+    length(Mov.aom2seq), CFG.system);
+```
+
 ##### Initializing an experiment.
 
 After setting up the CFG and other experimental specific parameters, we need to execute some basic commands to establish a connection with ICANDI and load some default values. These commands are common to all experiments (as far as we are aware) and have been collected into a function, [exp.initialize()](https://github.com/RoordaLab/AOMcontrol/blob/master/%2Bexp/initialize.m), which can be called in a single line.
 ```
-[hAomControl, aom_fig_handle, CFG] = exp.initialize(CFG, fext);
+[hAomControl, aom_fig_handle] = exp.initialize(CFG, fext);
 ```
-
-##### Selecting cone locations.
-
-##### Correcting for TCA.
 
 ##### Generating stimuli 
 
