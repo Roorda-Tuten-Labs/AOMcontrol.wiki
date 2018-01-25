@@ -1,3 +1,8 @@
+#### Basics
+
+The AOMcontrol gui:
+
+[[images/AOMcontrol_gui.png]]
 
 #### File organization
 
