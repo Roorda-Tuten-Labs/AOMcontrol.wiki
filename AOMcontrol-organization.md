@@ -2,7 +2,7 @@
 
 The AOMcontrol gui:
 
-[[images/AOMcontro_gui.png]]
+[[images/AOMcontrol_gui.png]]
 
 #### File organization
 
