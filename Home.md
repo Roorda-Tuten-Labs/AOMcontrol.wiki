@@ -1,5 +1,7 @@
 ### Overview
 
+[[images/Harmening_2014_fig2.jpg]]
+
 AOMcontrol is a program for running vision experiments in a custom built AOSLO.
 
 The goal of AOMcontrol is to provide a simple MATLAB interface that allows the user to design experiments in a manner similar to a CRT monitor.
