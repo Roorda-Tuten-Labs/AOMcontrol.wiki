@@ -2,8 +2,6 @@
 
 * [Basics](https://github.com/RoordaLab/AOMcontrol/wiki/AOMcontrol-organization#basics)
 
-* [Organization](https://github.com/RoordaLab/AOMcontrol/wiki/AOMcontrol-organization)
-
 * [Parameter structures](https://github.com/RoordaLab/AOMcontrol/wiki/Parameter-structures)
     * [StimParams](https://github.com/RoordaLab/AOMcontrol/wiki/Parameter-structures#stimparams)
     * [SYSPARAMS](https://github.com/RoordaLab/AOMcontrol/wiki/Parameter-structures#sysparams)
