@@ -24,7 +24,4 @@
 
 * [Pupil tracker](https://github.com/RoordaLab/AOMcontrol/wiki/Pupil-tracker)
 
-* [Online vs. Offline mode](https://github.com/RoordaLab/AOMcontrol/wiki/Running-experiments-online-versus-offline)
-
-
 
