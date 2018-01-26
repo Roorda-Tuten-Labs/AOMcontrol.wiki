@@ -51,4 +51,6 @@ After setting up the CFG and other experimental specific parameters, we need to 
 
 #### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
 
-#### AOM1 or AOM2 offsets vs AOM0 location (loc).
+#### Best practices
+
+AOM1 or AOM2 offsets vs AOM0 location (loc).
