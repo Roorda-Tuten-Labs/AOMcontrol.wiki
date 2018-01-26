@@ -18,7 +18,7 @@ Typically this will load a gui such as this:
 
 The fields in CFG will then be used throughout the experiment to tailor the stimuli as directed by the user.
 
-##### Selecting cone locations.
+##### Selecting target locations.
 
 ##### Correcting for TCA.
 
@@ -47,6 +47,10 @@ After setting up the CFG and other experimental specific parameters, we need to 
 
 ##### PlayMovie()
 
+##### Collecting user input
+
 #### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
 
-#### AOM1 or AOM2 offsets vs AOM0 location (loc).
+#### Best practices
+
+AOM1 or AOM2 offsets vs AOM0 location (loc).

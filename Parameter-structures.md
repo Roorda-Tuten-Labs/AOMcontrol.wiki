@@ -11,7 +11,7 @@ StimParams tells ICANDI which files to load into buffer. The parameters of the [
 After changes are made to StimParams, [Parse_Load_Buffer()](https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#parse_load_buffer)
  ([source code](https://github.com/RoordaLab/AOMcontrol/blob/master/Parse_Load_Buffers.m)) must be called (with the parseon flag set to 0).
 
-###### StimParam fields:
+##### StimParam fields:
 
               aomoffs: AOM offsets. This should not be used. Set to 3x2 matrix of zeros.
              filepath: Not entirely clear what this does.

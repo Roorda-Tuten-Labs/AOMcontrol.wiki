@@ -1,8 +1,10 @@
 ### Overview
 
-AOMcontrol is a program for running vision experiments in a custom built AOSLO.
+**AOMcontrol is a program for running vision experiments in a custom built AOSLO.**
 
-The goal of AOMcontrol is to provide a simple MATLAB interface that allows the user to design experiments in a manner similar to a CRT monitor.
+[[images/Harmening_2014_fig2.jpg]]
+
+The goal of AOMcontrol is to provide a simple MATLAB interface that allows the user to design experiments in a manner similar to a CRT monitor. Above is a figure from [Harmening et al.](http://roorda.vision.berkeley.edu/Pubs/Harmening_JNeuro_2014.pdf) that illustrates a simple experiment run through AOMcontrol. The retina was imaged and tracked while points of light were targeted to cones of interest and subjects reported whether or not they saw the flashes.
 
 ### General information
 
@@ -19,7 +21,7 @@ All of the technology developed by the Roorda lab has been described in peer rev
 
 #### Versions, releases
 
-Major changes will be offered through [releases](https://github.com/RoordaLab/AOMcontrol/releases), which can be downloaded without needing to install or understand git. This functionality has not been setup yet, but will be shortly.
+Major changes will be offered through [releases](https://github.com/RoordaLab/AOMcontrol/releases), which can be downloaded without needing to install or understand git. The current release is a beta version. Users are encouraged to test their code with this version and report any bugs that can be fixed in the upcoming full release.
 
 #### Platform independence
 
