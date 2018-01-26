@@ -21,7 +21,7 @@ All of the technology developed by the Roorda lab has been described in peer rev
 
 #### Versions, releases
 
-Major changes will be offered through [releases](https://github.com/RoordaLab/AOMcontrol/releases), which can be downloaded without needing to install or understand git. This functionality has not been setup yet, but will be shortly.
+Major changes will be offered through [releases](https://github.com/RoordaLab/AOMcontrol/releases), which can be downloaded without needing to install or understand git. The current release is a beta version. Users are encouraged to test their code with this version and report any bugs that can be fixed in the upcoming full release.
 
 #### Platform independence
 
