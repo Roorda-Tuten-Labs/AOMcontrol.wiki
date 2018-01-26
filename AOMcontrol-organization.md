@@ -1,12 +1,42 @@
 #### Basics
 
-The AOMcontrol gui:
+From the command line run ```AOMcontrol```. This will prompt a series of dialogue boxes.
+
+##### 1. Indicate whether you are connected to an AOSLO.
+
+[[images/AOMcontrol_Online_vs_Offline.png]]
+
+Offline mode is provided to test experiments when not connected to an AOSLO. 
+
+##### 2. FPGA warning.
+
+If you answered yes to the first question you will be prompted with a second dialogue box warning you that your FPGA must be running before proceeding.
+
+[[images/warning_window.png]]
+
+If you accidentally answered yes to question 1 are not actually connected to an AOSLO/FPGA board, you will see a series error messages when you press 'ok'. Just run the ```AOMcontrol``` command again and select the correct option.
+
+#### 3. The AOMcontrol gui:
 
 [[images/AOMcontrol_gui.png]]
 
+This is the main gui from which you will run your experiments.
+
+##### Loading image files
+
+##### Loading experiments
+
+##### The simulator window
+
+##### TCA button
+
+##### Pupil tracking button
+
+##### H/V offsets and uW power sliders
+
 #### File organization
 
-The file structure of AOMcontrol is as follows: 
+AOMcontrol code is organized as follows: 
 
 ```
 AOMcontrol
