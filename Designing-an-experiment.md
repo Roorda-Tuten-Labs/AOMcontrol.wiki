@@ -18,7 +18,7 @@ Typically this will load a gui such as this:
 
 The fields in CFG will then be used throughout the experiment to tailor the stimuli as directed by the user.
 
-##### Selecting cone locations.
+##### Selecting target locations.
 
 ##### Correcting for TCA.
 
