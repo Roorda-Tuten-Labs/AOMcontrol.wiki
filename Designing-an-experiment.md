@@ -101,9 +101,12 @@ Things to consider when stimulating in a wavelength that is not being used for i
 1. Chromatic aberration.
 2. How stimulus locations are predicted in ICANDI.
 
-The implications of the later may not be immediately obvious. ICANDI uses the image and the stimulus size of the IR channel when making a prediction about where to put a stimulus. If the green or red stimulus is larger than the one in IR, ICANDI will only make a prediction for a portion of the green/red stimulus. This situation can lead to very poorly rendered stimuli, i.e. a vertical line will not necessarily be drawn as a vertical line. *Thus, it is critical that the IR stimulus be at least as large as the green/red.*
+The implications of the later may not be immediately obvious. ICANDI uses the image and the stimulus size of the IR channel when making a prediction about where to put a stimulus. If the green or red stimulus is larger than the one in IR, ICANDI will only make a prediction for a portion of the green/red stimulus. This situation can lead to very poorly rendered stimuli, i.e. a vertical line will not necessarily be drawn as a vertical line, particularly when the green/red stimulus is larger than 64x64 pixels (see below). *Thus, it is critical that the IR stimulus be at least as large as the green/red.*
 
 To avoid such a situation, stimulus creation functions in [+stim](https://github.com/RoordaLab/AOMcontrol/tree/master/%2Bstim) will dynamically change the size of the IR image to accommodate the size of your green stimulus (not currently implemented for red). If the green stimulus is larger than 9x9 pixels, the IR stimulus will be buffered with ones. In other words, a 9x9 decrement will be drawn within a larger frame of ones so that the decrement will remain 9x9 and the outer edge will still have light for forming an image of the retina.
+
+Lastly, it is worth nothing here that for stimuli larger than 64 pixels, ICANDI breaks the stimulus into multiple strips and makes predictions of where to place each strip independently. This feature is meant to improve the rendering of large stimuli, but as described above, it can lead to complications if you are not aware of it. (*Note:* The implementation of this algorithm may change on the new 605 FPGA boards, so stay tuned.)
+
 
 #### Linearity of AOM output: buf vs bmp vs Mov.aom1pow
 
