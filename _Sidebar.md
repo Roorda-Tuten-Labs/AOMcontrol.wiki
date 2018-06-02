@@ -20,7 +20,7 @@
         * [PlayMovie()](https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#playmovie)
         * [Collecting user input](https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#collecting-user-input)
     * [AOM linearity](https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#linearity-of-aom-output-buf-vs-bmp-vs-movaom1pow)
-    * [Best practices]https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#best-practices)
+    * [Best practices](https://github.com/RoordaLab/AOMcontrol/wiki/Designing-an-experiment#best-practices)
 
 * [Pupil tracker](https://github.com/RoordaLab/AOMcontrol/wiki/Pupil-tracker)
 
