@@ -1,8 +1,8 @@
-AOMcontrol is built around four parameter structures that ultimately control the physical AOMs. During an experiment, the parameters are sent on the fly to either ICANDI or the FPGA board via ICANDI in order to update the behavior of the system. Therefore, understanding the role of each parameter structure and when it should be updated is critical to successfully implementing a psychophysical routine.
+AOMcontrol is built around four parameter structures that ultimately control the physical AOMs. During an experiment, the parameters are sent before each trial to ICANDI in order to update the behavior of the system. Understanding the role of each parameter structure and when it should be updated is critical to successfully implementing a psychophysical routine.
 
 #### Parameter organization within an AOMcontrol experiment
 
-The parameters for controlling stimuli are organized into four structures with self explanatory names (**StimParams**, **SYSPARAMS**, **VideoParams**, **Mov**). Properly setting the fields in each structure to produce the desired behavior is not always entirely straight forward. Below is a list of the fields in each structure and a brief description of how those parameters are used.
+The parameters for controlling stimuli are organized into four structures with self explanatory names (**StimParams**, **SYSPARAMS**, **VideoParams**, **Mov**). Below is a list of the fields in each structure and a brief description of how those parameters are used.
 
 #### StimParams
 
@@ -91,7 +91,7 @@ During a typical experiment, the Mov structure will be updated before each trial
      aom2pow: An array of floats (1xNframes) ranging from 0-1 that will scale each frame.
     aom2offx: An array of ints (1xNframes) that specify the offset in x to display a stimulus.
     aom2offy: An array of ints (1xNframes) that specify the offset in y to display a stimulus.
-     gainseq: Array of floats (-1 to 1) that control the tracking gain for each frame. Not clear if this works.
+     gainseq: Array of floats (-1 to 1) that control the tracking gain for each frame.
     angleseq: Unclear what this does.
     stimbeep: Array of booleans (1xNframes) to indicate a beep.
          frm: 1
