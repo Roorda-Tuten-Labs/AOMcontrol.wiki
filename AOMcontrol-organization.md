@@ -24,15 +24,27 @@ This is the main gui from which you will run your experiments.
 
 ##### Loading image files
 
+Select a bmp file to render.
+
 ##### Loading experiments
+
+Select the experiments radio button at the top. Then select the desired experiment from the drop down menu and press "Config & Start".
 
 ##### The simulator window
 
+The center, maroon portion of the AOMcontrol gui will display the stimuli being rendered through the system in real time. It will also show stimuli during Offline testing mode.
+
 ##### TCA button
+
+Loads image based TCA stimuli. Make sure that ICANDI stabilization mode is running and a stimulus location has been selected in the stabilized frame.
 
 ##### Pupil tracking button
 
+See [documentation](https://github.com/RoordaLab/AOMcontrol/wiki/Pupil-tracker) for more details.
+
 ##### H/V offsets and uW power sliders
+
+These sliders should be disabled in the current version of AOMcontrol. They should be set in experiment scripts.
 
 #### File organization
 
